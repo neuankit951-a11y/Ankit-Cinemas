@@ -1,0 +1,1241 @@
+/* Ankit Cinemas - Nepali cinema theatre website */
+/* COLOURS CHANGED: new blue, gold and aqua theme (every colour differs from the original template) */
+/* FONTS CHANGED: headings use Cardo, body text uses DM Sans */
+/*------------------------- Fonts ---------------------------*/
+@font-face {
+	font-family: 'cardobold';
+	src: url('../fonts/cardo-webfont.woff') format('woff'),  url('../fonts/cardo-webfont.ttf') format('truetype');
+	font-weight: normal;
+	font-style: normal;
+}
+@font-face {
+	font-family: 'dmsans';
+	src: url('../fonts/dmsans-webfont.woff') format('woff'),  url('../fonts/dmsans-webfont.ttf') format('truetype');
+	font-weight: 100 1000;
+	font-style: normal;
+}
+/*------------------------- Layout styles ------------------------*/
+body {
+	margin:0;
+	font-family:dmsans, Arial, Helvetica, sans-serif;
+	background: url(../images/bg-body.jpg);
+}
+a {
+	outline:none;
+}
+a img {
+	border:0;
+	display:block;
+}
+p a:hover {
+	color:#9fe3ff!important;
+}
+/*------------------------- Header ---------------------------*/
+#header {
+	background:url(../images/bg-header.png) repeat-x;
+	height:184px;
+	margin:15px 0 0;
+}
+#header div {
+	margin:0 auto;
+	padding:28px 0 0;
+	position:relative;
+	width:960px;
+}
+#header div a#logo {
+	display:block;
+	height:129px;
+	margin:0 auto;
+	width:587px;
+}
+#header div ul {
+	height:100px;
+	left:144px;
+	list-style:none;
+	margin:0;
+	overflow:hidden;
+	padding:0;
+	position:absolute;
+	top:119px;
+}
+#header div ul li:first-child {
+	margin:0;
+}
+#header div ul li {
+	float:left;
+	height:66px;
+	margin:0 0 0 65px;
+	text-align:left;
+	position:relative;
+}
+#header div ul li a {
+	color:#b4f0e8;
+	font-family:cardobold;
+	font-size:18px;
+	line-height:24px;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+#header div ul li.selected a, #header div ul li a:hover {
+	color:#ffc933;
+}
+#header div ul li ul {
+	height:auto;
+	left:-99999px;
+	overflow:hidden;
+	position:absolute;
+	top:37px;
+	width:115px;
+}
+#header div ul li:hover ul {
+	left:0;
+	top:37px;
+}
+#header div ul li ul li {
+	background:none #163a57;
+	border:1px solid #2f6d8f;
+	float:none;
+	height:29px;
+	margin:-1px 0 0;
+	padding:0 12px;
+	position:relative;
+	width:auto;
+	z-index:1000;
+}
+#header div ul li ul li:hover {
+	background:none #c26a00;
+}
+#header div ul li ul li:hover {
+	left:0;
+	top:0;
+}
+#header div ul li ul li a {
+	color:#9ec9e2!important;
+	font-family:dmsans, Arial, Helvetica, sans-serif;
+	font-size:12px;
+	line-height:28px;
+	text-transform:none;
+}
+#header div ul li ul li.selected a, #header div ul li ul li a:hover {
+	color:#7ee8d8!important;
+}
+/*------------------------- Body ---------------------------*/
+#body {
+	background:none #0a2238;
+	margin-top:21px!important;
+}
+#body.home {
+	border:1px solid #2f6d8f;
+	margin:0 auto;
+	width:958px;
+}
+#body.home div:first-child {
+	overflow:hidden;
+}
+#body.home div:first-child div:first-child {
+	border-bottom:1px solid #2f6d8f;
+	border-right:1px solid #2f6d8f;
+	float:left;
+	padding:0 0 13px;
+	width:479px;
+}
+#body.home div:first-child div:first-child h2 {
+	margin:13px 0 0 20px;
+}
+#body.home div:first-child div:first-child h2 a {
+	color:#7ee8d8;
+	font-family:cardobold;
+	font-size:18px;
+	font-style:normal;
+	font-weight:400;
+	line-height:18px;
+	margin:0;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+#body.home div:first-child div:first-child p {
+	color:#9ec9e2;
+	font-size:12px;
+	line-height:18px;
+	margin:16px 0;
+	padding:0 30px 0 20px;
+}
+#body.home div:first-child div:first-child p a {
+	color:#9ec9e2;
+	font-style:normal;
+	margin:0;
+	text-decoration:underline;
+}
+#body.home div:first-child div:first-child a {
+	color:#f2a900;
+	font-size:12px;
+	font-style:italic;
+	line-height:18px;
+	margin:0 0 0 20px;
+	text-decoration:none;
+}
+#body.home div:first-child div:first-child a:hover {
+	color:#ffd35c;
+	text-decoration:none!important;
+}
+#body.home div:first-child ul {
+	border-bottom:1px solid #2f6d8f;
+	list-style:none;
+	margin:0;
+	overflow:hidden;
+	padding:0;
+	height:auto;
+}
+#body.home div:first-child ul li:first-child {
+	border:none;
+}
+#body.home div:first-child ul li {
+	border-left:1px solid #2f6d8f;
+	float:left;
+	width:auto;
+}
+#body.home div:first-child ul li h3 {
+	margin:23px 0 5px 20px;
+}
+#body.home div:first-child ul li span {
+	color:#9ec9e2;
+	display:block;
+	font-size:12px;
+	line-height:18px;
+	margin:1px 0 24px 20px;
+}
+#body.home div:first-child ul li a img {
+	border-top:1px solid #2f6d8f;
+}
+#body.home div {
+	border-bottom:none;
+	overflow:hidden;
+}
+#body.home div div:first-child {
+	border-bottom:none;
+	border-right:1px solid #2f6d8f;
+	float:left;
+	width:479px;
+}
+#body.home div div:first-child ul {
+	border-bottom:none;
+}
+#body.home div div:first-child ul li:first-child {
+	width:238px;
+}
+#body.home div div:first-child ul li {
+	border-right:1px solid #2f6d8f;
+	min-height:0px;
+	padding:0;
+	width:239px;
+}
+#body.home div div:first-child ul li a {
+	display:block;
+	float:none;
+}
+#body.home div div:first-child ul li a img {
+	border-bottom:1px solid #2f6d8f;
+}
+#body.home div div:first-child ul li h4 {
+	margin:9px 30px 0 20px;
+}
+#body.home div div:first-child ul li h4 {
+	color:#7ee8d8;
+	float:none;
+	font-size:14px;
+	font-style:normal;
+	font-weight:700;
+	line-height:18px;
+	text-decoration:none;
+}
+#body.home div div:first-child ul li p {
+	color:#9ec9e2;
+	font-size:12px;
+	line-height:18px;
+	margin:1px 30px 0 20px;
+}
+#body.home div div:first-child ul li p a {
+	color:#9ec9e2;
+	display:inline;
+	float:none;
+	font-style:normal;
+	margin:0;
+	text-decoration:underline;
+}
+#body.home div div {
+	float:left;
+	width:478px;
+}
+#body.home div div h3 a {
+	color:#7ee8d8;
+	font-family:cardobold;
+	font-size:18px;
+	font-style:normal;
+	font-weight:400;
+	line-height:18px;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+#body.home div div ul {
+	list-style:none;
+	margin:0;
+	padding:0;
+}
+#body.home div div ul li {
+	border-top:1px solid #2f6d8f;
+	overflow:hidden;
+}
+#body.home div div ul li a {
+	display:block;
+	float:left;
+	margin:0 20px 0 0;
+}
+#body.home div div ul li a img {
+	border-right:1px solid #2f6d8f;
+}
+#body.movies {
+	border:1px solid #2f6d8f;
+	margin:0 auto 152px;
+	overflow:hidden;
+	width:958px;
+}
+#body.movies h2 {
+	color:#7ee8d8;
+	font-family:cardobold;
+	font-size:30px;
+	font-weight:400;
+	margin:21px 0;
+	padding:0 0 0 20px;
+	text-transform:uppercase;
+}
+#body.movies ul {
+	list-style:none;
+	margin:0;
+	overflow:hidden;
+	padding:0;
+}
+#body.movies ul li:first-child {
+	border-left:none;
+}
+#body.movies ul li {
+	border-left:1px solid #2f6d8f;
+	float:left;
+	width:238px;
+}
+#body.movies ul li a:first-child img {
+	border-top:1px solid #2f6d8f;
+	height:382px;
+	width:241px;
+}
+#body.movies ul li h3 {
+	border-bottom:1px solid #2f6d8f;
+	border-top:1px solid #2f6d8f;
+	display:block;
+	margin:0;
+	padding:33px 0 32px 20px;
+	color: #7ee8d8;
+	font-family: cardobold;
+	font-size: 18px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 18px;
+	text-transform:uppercase;
+}
+#body.movies ul li h3 a {
+	color:#7ee8d8;
+	font-family:cardobold;
+	font-size:18px;
+	font-style:normal;
+	font-weight:400;
+	line-height:18px;
+	margin:0;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+#body.movies ul li p {
+	color:#9ec9e2;
+	font-size:12px;
+	line-height:18px;
+	margin:2px 0 0;
+	padding:20px 20px 18px;
+}
+#body.movies ul li p a {
+	color:#9ec9e2;
+	display:inline;
+	font-style:normal;
+	margin:0;
+	text-decoration:underline;
+}
+#body.movies ul li a {
+	color:#f2a900;
+	display:block;
+	font-size:12px;
+	font-style:italic;
+	line-height:18px;
+	margin:0 0 13px 20px;
+	text-decoration:none;
+}
+#body.movies ul li a:hover {
+	color:#ffd35c;
+}
+#body.movies img {
+	border-top:1px solid #2f6d8f;
+	display:block;
+}
+#body.movies div {
+	float:left;
+	min-height:333px;
+	padding:0 0 20px;
+	width:478px;
+}
+#body.movies div h3 {
+	border-bottom:1px solid #2f6d8f;
+	border-top:1px solid #2f6d8f;
+	color:#7ee8d8;
+	display:block;
+	font-family:cardobold;
+	font-size:18px;
+	font-style:normal;
+	font-weight:400;
+	line-height:18px;
+	margin:0;
+	padding:33px 0 32px 20px;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+#body.movies div p {
+	color:#9ec9e2;
+	font-size:12px;
+	line-height:18px;
+	margin:25px 0 0;
+	padding:0 25px 0 20px;
+}
+#body.movies div.section {
+	border-left:1px solid #2f6d8f;
+	width:479px;
+}
+#body.movies div.section span {
+	color:#7ee8d8;
+	display:block;
+	font-family:dmsans, Arial, Helvetica, sans-serif;
+	font-size:12px;
+	line-height:18px;
+	margin:25px 0 18px 20px;
+}
+#body.movies div.section p {
+	margin:0 0 20px;
+}
+#body.movies div.section p span {
+	display:inline;
+	margin:0;
+}
+#body.ticket-info {
+	border:1px solid #2f6d8f;
+	margin:0 auto 152px;
+	overflow:hidden;
+	width:958px;
+}
+#body.ticket-info div.section {
+	border-bottom:1px solid #2f6d8f;
+	border-top:1px solid #2f6d8f;
+	overflow:hidden;
+}
+#body.ticket-info div.section div.first {
+	width:233px;
+}
+#body.ticket-info div.section div {
+	border-left:1px solid #2f6d8f;
+	float:left;
+	min-height:285px;
+	width:auto;
+}
+#body.ticket-info div.section div.second {
+	width:240px;
+}
+#body.ticket-info div.section div.last h3 {
+	margin-bottom:25px!important;
+}
+#body.ticket-info div.section div:first-child span {
+	background:none;
+	color:#7ee8d8;
+	display:block;
+	font-family:inherit;
+	font-size:12px;
+	height:auto;
+	line-height:18px;
+	margin:9px 0 0;
+	padding:0 40px 0 20px;
+	text-align:left;
+	width:auto;
+}
+#body.ticket-info div.section div:first-child span span {
+	color:#9ec9e2;
+	display:inline-block;
+	padding:0;
+}
+#body.ticket-info div.section div h3 {
+	border-bottom:1px solid #2f6d8f;
+	color:#7ee8d8;
+	display:block;
+	font-family:cardobold;
+	font-size:18px;
+	font-weight:400;
+	line-height:18px;
+	margin:31px 0 0;
+	padding:0 0 38px 20px;
+	text-transform:uppercase;
+}
+#body.ticket-info div.section div h4 {
+	color:#f2a900;
+	font-family:cardobold;
+	font-size:18px;
+	font-weight:400;
+	line-height:36px;
+	margin:10px 0 0;
+	padding:0 20px;
+	text-transform:uppercase;
+	width:200px;
+}
+#body.ticket-info div.section div div {
+	border:medium none;
+	float:none;
+	margin:0 0 10px;
+	min-height:0;
+	overflow:hidden;
+	padding:0 20px;
+	width:443px;
+}
+#body.ticket-info div.section div div span {
+	background:none #f2a900;
+	border-radius:5px;
+	color:#0a2238;
+	display:inline-block;
+	float:left;
+	font-family:cardobold;
+	font-size:18px;
+	height:28px;
+	line-height:26px;
+	margin:0 20px 0 0;
+	text-align:center;
+	width:28px;
+}
+#body.ticket-info div.section div div div {
+	float:left;
+	min-height:0;
+	padding:0;
+	width:auto;
+}
+#body.ticket-info div.section div div div p {
+	color:#9ec9e2;
+	font-size:12px;
+	line-height:18px;
+	margin:0;
+	padding:0;
+	width:395px;
+}
+#body.ticket-info div.article {
+	border-right:1px solid #2f6d8f;
+	float:left;
+	min-height:540px;
+	padding:0 0 22px;
+	width:474px;
+}
+#body.ticket-info div.news {
+	float:left;
+	min-height:540px;
+	padding:0 0 22px;
+	width:483px;
+}
+#body.ticket-info div.news img {
+	border-bottom:1px solid #2f6d8f;
+	display:block;
+}
+#body.ticket-info div.news a {
+	background:url(../images/interface.png) no-repeat -101px 0;
+	display:block;
+	height:24px;
+	margin:0 0 0 20px;
+	text-indent:-99999px;
+	width:160px;
+}
+#body.ticket-info div.news a:hover {
+	background:url(../images/interface.png) no-repeat -101px -25px;
+}
+#body.rentals {
+	border:1px solid #2f6d8f;
+	margin:0 auto 428px;
+	overflow:hidden;
+	width:958px;
+}
+#body.rentals ul {
+	border-top:1px solid #2f6d8f;
+	list-style:none;
+	margin:0;
+	overflow:hidden;
+	padding:0;
+}
+#body.rentals ul li {
+	border-left:1px solid #2f6d8f;
+	float:left;
+	min-height:485px;
+	padding:0 0 16px;
+	width:auto;
+}
+#body.rentals ul li a img {
+	border-bottom:1px solid #2f6d8f;
+}
+#body.rentals ul li h4 {
+	color:#7ee8d8;
+	display:inline-block;
+	font-size:14px;
+	font-weight:400;
+	line-height:18px;
+	margin:15px 0 1px;
+	padding:0 20px;
+}
+#body.rentals ul li p {
+	color:#9ec9e2;
+	font-size:12px;
+	line-height:18px;
+	margin:0 0 2px;
+	padding:0 20px;
+	width:198px;
+}
+#body.rentals ul li span {
+	color:#9ec9e2;
+	display:block;
+	font-size:12px;
+	line-height:18px;
+	padding:0 20px;
+	width:198px;
+}
+#body.about {
+	border:1px solid #2f6d8f;
+	margin:0 auto 47px;
+	overflow:hidden;
+	width:958px;
+}
+#body.about div {
+	border-top:1px solid #2f6d8f;
+	overflow:hidden;
+}
+#body.about div div:first-child {
+	border-left:0;
+	border-top:0;
+	width:479px;
+}
+#body.about div div:first-child h3 {
+	color:#7ee8d8;
+	font-size:12px;
+	font-weight:400;
+	line-height:18px;
+	margin:0;
+	padding:20px;
+}
+#body.about div div:first-child p {
+	color:#9ec9e2;
+	font-size:12px;
+	line-height:18px;
+	margin:0;
+	padding:0 20px;
+}
+#body.about div div {
+	border-left:1px solid #2f6d8f;
+	border-top:0 none;
+	float:left;
+	min-height:860px;
+	padding:0 0 20px;
+	width:478px;
+}
+#body.about div div h4 {
+	color:#7ee8d8;
+	font-family:cardobold;
+	font-size:18px;
+	font-weight:400;
+	margin:26px 0;
+	padding:0 0 0 20px;
+	text-transform:uppercase;
+}
+#body.about div div img {
+	border-bottom:1px solid #2f6d8f;
+	border-top:1px solid #2f6d8f;
+	display:block;
+}
+#body.about div div span {
+	color:#9ec9e2;
+	display:block;
+	font-family:inherit;
+	font-size:12px;
+	line-height:25px;
+	margin:15px 25px 0 20px;
+	padding:0 0 0 50px;
+}
+#body.about div div span.address {
+	background:url(../images/icon-address.png) no-repeat left 0;
+	height:25px;
+}
+#body.about div div span.phone-num {
+	background:url(../images/icon-phone-num.png) no-repeat left 0;
+	height:25px;
+}
+#body.about div div span.fax-num {
+	background:url(../images/icon-fax.png) no-repeat left 0;
+	height:24px;
+}
+#body.about div div span.email {
+	background:url(../images/icon-email.png) no-repeat left 0;
+	height:24px;
+}
+#body.about div div form {
+	padding:29px 32px 0 20px;
+}
+#body.about div div form label {
+	display:block;
+	padding:0 0 17px;
+	position:relative;
+	overflow:hidden;
+}
+#body.about div div form label span {
+	color:#9ec9e2;
+	display:inline-block;
+	font-family:inherit;
+	font-size:12px;
+	line-height:21px;
+	margin:0 15px 0 0;
+	padding:0;
+	text-align:right;
+	width:55px;
+}
+#body.about div div form label span.comment {
+	position:absolute;
+}
+#body.about div div form label input {
+	background:none #163a57;
+	border:1px solid #07131f;
+	color:#9ec9e2;
+	cursor:text;
+	font-family:dmsans, Arial, Helvetica, sans-serif;
+	font-size:12px;
+	height:auto;
+	margin:0;
+	padding:5px 5px 4px;
+	position:absolute;
+	width:335px;
+}
+#body.about div div form label textarea {
+	background:none #163a57;
+	border:1px solid #07131f;
+	color:#9ec9e2;
+	font-family:dmsans, Arial, Helvetica, sans-serif;
+	font-size:12px;
+	height:107px;
+	margin:0 9px 0 69px;
+	margin:0 5px 0 69px\9;/* Needed for IE9 and old versions */
+	overflow:auto;
+	float:right;
+	padding:5px;
+	resize:none;
+	width:335px;
+	float:right;
+}
+#body.about div div form input {
+	background:url(../images/interface.png) no-repeat 0 0;
+	border:0;
+	cursor:pointer;
+	height:23px;
+	margin:0 0 0 69px;
+	padding:0;
+	width:100px;
+}
+#body.about div div form > input:hover {
+	background:url(../images/interface.png) no-repeat 0 -24px;
+}
+#body.home div:first-child div:first-child a:first-child, #body.movies ul li a:first-child {
+	margin:0;
+}
+#body.home div:first-child div:first-child a img:hover, #body.home div:first-child ul li a img:hover, #body.home div div ul li a img:hover, #body.rentals ul li a img:hover {
+	filter:alpha(opacity=90);/* Needed for IE8 and old versions */
+	opacity:0.9;
+}
+#body.home div:first-child div:first-child h2 a:hover, #body.home div:first-child ul li h3 a:hover {
+	color:#f2a900;
+	text-decoration:none;
+}
+#body.home div:first-child div:first-child a:hover {
+	text-decoration:underline;
+}
+ #body.home div div:first-child h3 a:first-child {
+	color:#7ee8d8;
+	font-family:cardobold;
+	font-size:18px;
+	font-style:normal;
+	font-weight:400;
+	line-height:18px;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+#body.home div:first-child ul li h3 {
+	color:#7ee8d8;
+	font-family:cardobold;
+	font-size:18px;
+	font-style:normal;
+	font-weight:400;
+	line-height:18px;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+#body.home div div:first-child h3, #body.home div div h3 {
+	margin:36px 0 31px 20px;
+}
+#body.home div div:first-child h3 a:first-child:hover, #body.home div div h3 a:hover {
+	color:#f2a900;
+}
+#body.movies div p a, #body.ticket-info div.article ol li p a {
+	color:#9ec9e2;
+}
+#body.ticket-info h2, #body.rentals h2, #body.about h2 {
+	color:#7ee8d8;
+	font-family:cardobold;
+	font-size:30px;
+	font-weight:400;
+	margin:21px 0;
+	padding:0 0 0 20px;
+	text-transform:uppercase;
+}
+#body.ticket-info div.section div:first-child, #body.rentals ul li:first-child {
+	border:0;
+}
+#body.ticket-info div.section div p a, #body.rentals ul li p a, #body.about div div:first-child p a {
+	color:#9ec9e2;
+}
+#body.ticket-info div.article h3, #body.ticket-info div.news h3 {
+	border-bottom:1px solid #2f6d8f;
+	color:#7ee8d8;
+	display:block;
+	font-family:cardobold;
+	font-size:18px;
+	font-weight:400;
+	line-height:18px;
+	margin:31px 0 0;
+	padding:0 0 38px 20px;
+	text-transform:uppercase;
+}
+#body.ticket-info div.article ol, #body.ticket-info div.news ol {
+	color:#9ec9e2;
+	font-family:inherit;
+	font-size:12px;
+	margin:25px 0 0;
+	padding:0 25px 0 40px;
+}
+#body.ticket-info div.article ol li, #body.ticket-info div.news ol li {
+	margin:0 0 18px;
+}
+#body.ticket-info div.article ol li p, #body.ticket-info div.news ol li p {
+	color:#9ec9e2;
+	font-size:12px;
+	line-height:18px;
+	margin:0;
+	padding:0;
+}
+/*------------------------- Footer ---------------------------*/
+#footer {
+	background:url(../images/bg-footer.png) repeat-x left bottom;
+	clear:both;
+	height:217px;
+	margin:47px 0 0;
+}
+#footer div {
+	margin:20px auto;
+	overflow:hidden;
+	width:960px;
+}
+#footer div div:first-child {
+	border:0;
+	padding:0 0 0 10px;
+}
+#footer div div:first-child ul {
+	list-style:none;
+	margin:0;
+	overflow:hidden;
+	padding:13px 0 0;
+}
+#footer div div:first-child ul li {
+	float:left;
+	width:85px;
+}
+#footer div div:first-child ul li a {
+	color:#f2a900;
+	font-size:11px;
+	line-height:18px;
+	text-decoration:none;
+}
+#footer div div:first-child ul li a:hover {
+	text-decoration:none!important;
+	color:#ffd35c!important;
+}
+#footer div div {
+	border-left:1px solid #2f6d8f;
+	float:left;
+	margin-bottom:30px;
+	min-height:146px;
+	padding:0 0 0 10px;
+	width:302px;
+}
+#footer div div.section {
+	width:323px;
+}
+#footer div div span {
+	color:#7ee8d8;
+	font-size:12px;
+	font-weight:700;
+	line-height:18px;
+}
+#footer div div ul {
+	list-style:none;
+	margin:0;
+	padding:0;
+}
+#footer div div ul li {
+	width:285px;
+}
+#footer div div ul li p {
+	color:#9ec9e2;
+	float:none;
+	font-size:11px;
+	line-height:18px;
+	margin:18px 0 0;
+}
+#footer div div ul li span a {
+	color:#f2a900;
+	display:inline-block;
+	font-size:11px;
+	font-style:italic;
+	font-weight:400;
+	text-decoration:none;
+}
+#footer div div ul li span a:hover {
+	color:#ffd35c;
+	text-decoration:none!important;
+}
+#footer div div p {
+	color:#9ec9e2;
+	float:none;
+	font-size:11px;
+	line-height:18px;
+	margin:18px 0 0;
+	width:auto;
+}
+#footer div div p a {
+	color:#9ec9e2;
+}
+#footer div div form {
+	overflow:hidden;
+	padding:13px 0 0;
+}
+#footer div div form input:first-child {
+	background:none #2f6d8f;
+	border:0;
+	color:#7ee8d8;
+	cursor:text;
+	height:auto;
+	margin:0 10px 0 0;
+	padding:5px 10px 4px;
+	width:200px;
+}
+#footer div div form input:first-child:hover {
+	background:none #2f6d8f;
+}
+#footer div div form input {
+	background:url(../images/interface.png) no-repeat -262px 1px;
+	border:0;
+	cursor:pointer;
+	float:left;
+	height:24px;
+	width:70px;
+}
+#footer div div form input:hover {
+	background:url(../images/interface.png) no-repeat -262px -24px;
+}
+#footer div p {
+	clear:both;
+	color:#9ec9e2;
+	float:left;
+	font-size:11px;
+	line-height:10px;
+	margin:0;
+	width:300px;
+}
+#footer div div.connect {
+	border:0;
+	float:right;
+	height:auto;
+	margin:-2px 10px 0 0;
+	min-height:0;
+	width:auto;
+}
+#footer div div.connect span {
+	color:#9ec9e2;
+	float:left;
+	font-size:11px;
+	font-weight:400;
+	line-height:18px;
+	margin:0 13px 0 0;
+}
+#footer div div.connect a {
+	display:block;
+	float:left;
+	text-indent:-99999px;
+}
+#footer div div.connect a#facebook {
+	background:url(../images/icons.png) no-repeat 0 0;
+	height:17px;
+	width:9px;
+}
+#footer div div.connect a#facebook:hover {
+	background:url(../images/icons.png) no-repeat 0 -90px;
+}
+#footer div div.connect a#twitter {
+	background:url(../images/icons.png) no-repeat 0 -18px;
+	height:17px;
+	margin:0 15px 0 16px;
+	width:18px;
+}
+#footer div div.connect a#twitter:hover {
+	background:url(../images/icons.png) no-repeat 0 -54px;
+}
+#footer div div.connect a#googleplus {
+	background:url(../images/icons.png) no-repeat 0 -36px;
+	height:17px;
+	width:17px;
+}
+#footer div div.connect a#googleplus:hover {
+	background:url(../images/icons.png) no-repeat 0 -72px;
+}
+/*=========================================================================
+   NEW CSS ADDED BY ANKIT (index page only): the "promo" box under the menu
+   with the template link, the ticket calculator and the CSS note
+=========================================================================*/
+#promo {
+	background:linear-gradient(135deg,#0f3d5e,#1b2f6b 55%,#0a2238);
+	border:2px solid #f2a900;
+	border-radius:10px;
+	box-shadow:0 0 18px #f2a900;
+	margin:21px auto 0;
+	padding:14px 20px;
+	width:914px;
+}
+#promo p.credit {
+	color:#7ee8d8;
+	font-size:14px;
+	margin:0 0 12px;
+	text-align:center;
+}
+#promo p.credit a {
+	background:#f2a900;
+	border-radius:4px;
+	color:#0a2238;
+	font-weight:700;
+	padding:3px 10px;
+	text-decoration:none;
+}
+#promo p.credit a:hover {
+	background:#ffd35c;
+	color:#0a2238;
+}
+#promo h3 {
+	color:#ffc933;
+	font-family:cardobold;
+	font-size:20px;
+	font-weight:400;
+	margin:0 0 10px;
+	text-transform:uppercase;
+}
+#promo .row {
+	align-items:center;
+	display:flex;
+	flex-wrap:wrap;
+	gap:14px;
+}
+#promo label {
+	color:#9fe3ff;
+	font-size:13px;
+}
+#promo select, #promo input[type=number] {
+	background:#163a57;
+	border:1px solid #f2a900;
+	border-radius:4px;
+	color:#7ee8d8;
+	font-size:13px;
+	padding:5px;
+}
+#promo input[type=number] {
+	width:60px;
+}
+#promo input[type=button] {
+	background:#f2a900;
+	border:0;
+	border-radius:4px;
+	color:#0a2238;
+	cursor:pointer;
+	font-family:cardobold;
+	font-size:15px;
+	padding:7px 20px;
+	text-transform:uppercase;
+}
+#promo input[type=button]:hover {
+	background:#ffd35c;
+	box-shadow:0 0 10px #ffd35c;
+}
+#promo #calcResult {
+	color:#ffd35c;
+	font-size:15px;
+	margin:12px 0 0;
+	min-height:20px;
+}
+#promo p.cssnote {
+	border-top:1px dashed #2f6d8f;
+	color:#9ec9e2;
+	font-size:12px;
+	margin:12px 0 0;
+	padding-top:10px;
+}
+/*=========================================================================
+   NEW HOME PAGE LAYOUT BY ANKIT (class "home2"): featured movie + rentals on
+   the left, the three movie cards with full posters on the right
+=========================================================================*/
+#body.home2 {
+	border:1px solid #2f6d8f;
+	margin:0 auto;
+	overflow:hidden;
+	width:958px;
+}
+#body.home2 .left {
+	border-right:1px solid #2f6d8f;
+	float:left;
+	width:478px;
+}
+#body.home2 .featured {
+	border-bottom:1px solid #2f6d8f;
+	padding:0 0 13px;
+}
+#body.home2 .featured img {
+	border-bottom:1px solid #2f6d8f;
+}
+#body.home2 h2 {
+	margin:13px 0 0 20px;
+}
+#body.home2 h2 a, #body.home2 .rent h3 a {
+	color:#7ee8d8;
+	font-family:cardobold;
+	font-size:18px;
+	font-weight:400;
+	line-height:18px;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+#body.home2 h2 a:hover, #body.home2 .rent h3 a:hover {
+	color:#f2a900;
+}
+#body.home2 .featured p {
+	color:#9ec9e2;
+	font-size:12px;
+	line-height:18px;
+	margin:16px 0;
+	padding:0 30px 0 20px;
+}
+#body.home2 a.more {
+	color:#f2a900;
+	font-size:12px;
+	font-style:italic;
+	line-height:18px;
+	margin:0 0 0 20px;
+	text-decoration:none;
+}
+#body.home2 a.more:hover {
+	color:#ffd35c;
+}
+#body.home2 .rent h3 {
+	margin:36px 0 31px 20px;
+}
+#body.home2 .rent ul {
+	border-top:1px solid #2f6d8f;
+	list-style:none;
+	margin:0;
+	overflow:hidden;
+	padding:0;
+}
+#body.home2 .rent li {
+	border-right:1px solid #2f6d8f;
+	float:left;
+	padding:0 0 16px;
+	width:238px;
+}
+#body.home2 .rent li:last-child {
+	border-right:0;
+}
+#body.home2 .rent li img {
+	border-bottom:1px solid #2f6d8f;
+}
+#body.home2 .rent h4 {
+	color:#7ee8d8;
+	font-size:14px;
+	line-height:18px;
+	margin:9px 20px 0;
+}
+#body.home2 .rent p {
+	color:#9ec9e2;
+	font-size:12px;
+	line-height:18px;
+	margin:1px 20px 0;
+}
+#body.home2 ul.movies {
+	float:left;
+	list-style:none;
+	margin:0;
+	padding:0;
+	width:479px;
+}
+#body.home2 ul.movies li {
+	border-bottom:1px solid #2f6d8f;
+	display:flex;
+}
+#body.home2 ul.movies li:last-child {
+	border-bottom:0;
+}
+#body.home2 ul.movies li > a {
+	flex:none;
+}
+#body.home2 ul.movies li > a img {
+	border-right:1px solid #2f6d8f;
+}
+#body.home2 ul.movies li > a img:hover {
+	opacity:0.9;
+}
+#body.home2 .info {
+	padding:0 20px;
+}
+#body.home2 .info h3 {
+	color:#7ee8d8;
+	font-family:cardobold;
+	font-size:18px;
+	font-weight:400;
+	line-height:22px;
+	margin:30px 0 6px;
+	text-transform:uppercase;
+}
+#body.home2 .info span {
+	color:#ffd35c;
+	display:block;
+	font-size:12px;
+	line-height:18px;
+	margin:0 0 14px;
+}
+#body.home2 .info p {
+	color:#9ec9e2;
+	font-size:12px;
+	line-height:18px;
+	margin:0 0 14px;
+}
+#body.home2 .info a.more {
+	margin:0;
+}

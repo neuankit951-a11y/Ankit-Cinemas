@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title> Ankit Cinemas</title>
+	<link rel="stylesheet" href="css/style.css" type="text/css">
+</head>
+<body>
+	<div id="header">
+		<div>
+			<a href="index.html" id="logo"><img src="images/logo.png" alt=""></a>
+			<ul>
+				<li class="selected">
+					<a href="index.html">Home</a>
+				</li>
+				<li>
+					<a href="movies.html">Movies</a>
+					<ul>
+						<li>
+							<a href="movies.html">Now Showing</a>
+						</li>
+						<li>
+							<a href="movies.html">Coming Soon</a>
+						</li>
+					</ul>
+				</li>
+				<li>
+					<a href="ticket-info.html">Ticket Info</a>
+				</li>
+				<li>
+					<a href="rentals.html">Rentals</a>
+				</li>
+				<li>
+					<a href="about.html">About</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+	<div id="promo">
+		<p class="credit">This website is built from the free template: <a href="https://freewebsitetemplates.com/preview/cinematheaterwebsitetemplate/index.html" target="_blank">Click here to see the ORIGINAL TEMPLATE</a></p>
+		<h3>Ticket Price Calculator</h3>
+		<div class="row">
+			<label>Seat type: <select id="seat"><option value="700">Platinum Lounge - NPR 700</option><option value="450">Gold Class - NPR 450</option><option value="650">3D Experience - NPR 650</option></select></label>
+			<label>Tickets: <input type="number" id="qty" min="1" max="50" value="2"></label>
+			<label>Discount: <select id="disc"><option value="0">None</option><option value="0.2">Student with ID (20% off)</option><option value="0.15">Senior above 65 (15% off)</option></select></label>
+			<label><input type="checkbox" id="fri"> Friday evening offer (NPR 100 off each ticket)</label>
+			<input type="button" value="Calculate" onclick="calculateTicket()">
+		</div>
+		<p id="calcResult">Choose your seat and press Calculate to see your total in NPR.</p>
+		<p class="cssnote">CSS and JS changes I made: a new blue and gold colour theme on every page (all colours in css/style.css are different from the original template), and also add this new glowing promo box and JS calculator feature.</p>
+	</div>
+	<div id="body" class="home2">
+		<div class="left">
+			<div class="featured">
+				<a href="movie-details.html"><img src="images/baby-with-dog.jpg" alt=""></a>
+				<h2><a href="movie-details.html">Chhakka Panja 5</a></h2>
+				<p>
+					The much-loved Nepali comedy franchise is back with Deepak Raj Giri and the Chhakka Panja gang. Expect non-stop laughter, sharp wordplay and village-style humour that the whole family can enjoy. Now showing at Ankit Cinemas with Nepali dialogue and English subtitles.
+				</p>
+				<a href="movie-details.html" class="more">Read More</a>
+			</div>
+			<div class="rent">
+				<h3><a href="rentals.html">Rental Services</a></h3>
+				<ul>
+					<li>
+						<a href="rentals.html"><img src="images/conference.jpg" alt=""></a>
+						<h4>Wedding Receptions</h4>
+						<p>
+							A decorated hall with stage, lights and sound system for weddings and engagement parties.
+						</p>
+					</li>
+					<li>
+						<a href="rentals.html"><img src="images/cinema.jpg" alt=""></a>
+						<h4>Private Screenings</h4>
+						<p>
+							Watch a Nepali movie with your family and friends in a private cinema hall.
+						</p>
+					</li>
+				</ul>
+			</div>
+		</div>
+		<ul class="movies">
+			<li>
+				<a href="kabaddi-details.html"><img src="images/surfer.jpg" alt=""></a>
+				<div class="info">
+					<h3>Kabaddi 5</h3>
+					<span>Cinema 2</span>
+					<p>After the Final Match: friendship, love and humour in the Himalayas. A film by Ram Babu Gurung.</p>
+					<a href="kabaddi-details.html" class="more">Read More</a>
+				</div>
+			</li>
+			<li>
+				<a href="loot-details.html"><img src="images/soldiers.jpg" alt=""></a>
+				<div class="info">
+					<h3>Loot</h3>
+					<span>Cinema 3</span>
+					<p>A crime comedy about a group of friends who plan a bank robbery in Kathmandu.</p>
+					<a href="loot-details.html" class="more">Read More</a>
+				</div>
+			</li>
+			<li>
+				<a href="pashupati-details.html"><img src="images/ballet-dancer.jpg" alt=""></a>
+				<div class="info">
+					<h3>Pashupati Prasad</h3>
+					<span>Cinema 4</span>
+					<p>A dark comedy about a young village man trying to survive in the busy city of Kathmandu.</p>
+					<a href="pashupati-details.html" class="more">Read More</a>
+				</div>
+			</li>
+		</ul>
+	</div>
+	<div id="footer">
+		<div>
+			<div>
+				<span>Important Links</span>
+				<ul>
+					<li>
+						<a href="index.html">Home</a>
+					</li>
+					<li>
+						<a href="ticket-info.html">Ticket Info</a>
+					</li>
+					<li>
+						<a href="about.html">Location</a>
+					</li>
+					<li>
+						<a href="movies.html">Now Showing</a>
+					</li>
+					<li>
+						<a href="rentals.html">Rentals</a>
+					</li>
+					<li>
+						<a href="about.html">Contact details</a>
+					</li>
+					<li>
+						<a href="movies.html">Coming Soon</a>
+					</li>
+					<li>
+						<a href="about.html">About our organization</a>
+					</li>
+				</ul>
+			</div>
+			<div class="section">
+				<span>Student Details</span>
+				<ul>
+					<li>
+						<p>
+							Name
+						</p>
+						<span>- Ankit Neupane</span>
+					</li>
+					<li>
+						<p>
+							Student id
+						</p>
+						<span>- 26224546</span>
+					</li>
+				</ul>
+			</div>
+			<div>
+				<span>Sign Up here </span>
+				<p>
+					Get Nepali movie showtimes, new releases and special ticket offers from Ankit Cinemas straight to your inbox.
+				</p>
+				<form action="about.html">
+					<input type="text" onclick="this.value='';" onfocus="this.select()" onblur="this.value=!this.value?'Enter Email Address Here':this.value;" value="Enter Email Address Here">
+					<input type="submit" value="">
+				</form>
+			</div>
+			
+			<div class="connect">
+				<span>Stay Connected:</span> <a href="https://www.facebook.com/ankit.neupane.3591" id="facebook">facebook</a> <a href="mailto:neuankit951@.com2026-09-20 221636.png" id="googleplus">google+</a>
+			</div>
+		</div>
+	</div>
+	<script>
+		window.onload = function () {
+			alert("Namaste! Welcome to Ankit Cinemas - your home for Nepali movies.");
+		};
+		function calculateTicket() {
+			var price = Number(document.getElementById("seat").value);
+			var qty = parseInt(document.getElementById("qty").value, 10);
+			var disc = Number(document.getElementById("disc").value);
+			var result = document.getElementById("calcResult");
+			if (isNaN(qty) || qty < 1 || qty > 50) {
+				result.innerHTML = "Please enter a number of tickets between 1 and 50.";
+				return;
+			}
+			var offer = document.getElementById("fri").checked ? 100 : 0;
+			var full = price * qty;
+			var total = Math.round((price - offer) * qty * (1 - disc));
+			result.innerHTML = "You buy " + qty + " ticket(s). Total to pay: <b>NPR " + total + "</b> (you save NPR " + (full - total) + ")";
+		}
+	</script>
+</body>
+</html>
